@@ -1,0 +1,14 @@
+---
+description: Rigorous app audit — architecture, users, community research, E2E testing of every feature, and serial fixing
+globs: **
+alwaysApply: false
+---
+
+When the user asks for a deep app audit, end-to-end testing of every feature, user/community
+research, or fixing everything found, read `SKILL.md` in this skill folder in full and
+follow its phases. Do not summarise the protocol from this rule.
+
+Hard rules: confirm authorization and fix the feature denominator in Phase 0; attach
+evidence to every verdict; do not change code before the Phase 6 approval gate; fix one
+issue at a time; run the adversarial verifier and full re-test in Phase 8; take headline
+numbers from `scripts/coverage.py`.

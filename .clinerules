@@ -1,0 +1,4 @@
+For any app audit, E2E testing, user/community research or repair task, read SKILL.md in
+this skill folder in full and follow its phases. Confirm authorization, fix the feature
+denominator, attach evidence to every verdict, do not change code before the Phase 6
+approval gate, fix one issue at a time, and take coverage numbers from scripts/coverage.py.

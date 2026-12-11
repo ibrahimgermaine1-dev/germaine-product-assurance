@@ -1,0 +1,15 @@
+{
+  "name": "germaine-product-assurance",
+  "title": "Germaine Product Assurance Skill",
+  "description": "Evidence-backed end-to-end app audit: architecture, users, community research, serial feature testing and serial fixing.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "path": "germaine-product-assurance/",
+  "entry": "germaine-product-assurance/SKILL.md",
+  "files": [
+    "germaine-product-assurance/SKILL.md",
+    "germaine-product-assurance/references/",
+    "germaine-product-assurance/templates/",
+    "germaine-product-assurance/scripts/"
+  ]
+}
